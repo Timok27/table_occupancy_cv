@@ -1,0 +1,15 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+output.mp4
+events.csv
+report.txt
+frame_*.png
+problem_frame.png
+*.mp4
+
+*.mp4
+
+*.mp4
